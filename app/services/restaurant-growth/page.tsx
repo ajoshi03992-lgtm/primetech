@@ -59,35 +59,49 @@ const results = [
 
 const packages = [
   {
-    title: "Starter",
+    title: "Restraurant Launch",
     price: "₹7,999",
     features: [
       "Google Business Setup",
       "Basic SEO",
-      "Swiggy Listing",
+      "Swiggy Setup",
+      "Zomato Setup",
+      "Menu Digitization",
+      "Insta Business Setup",
+      "Whatsapp Business Setup",
+      "5 Promotional Banners",
       "1 Month Support",
     ],
   },
   {
-    title: "Growth",
-    price: "₹14,999",
+    title: "Restraurant Growth",
+    price: "₹11,999",
     features: [
-      "Instagram Management",
-      "Restaurant Website",
+      "Everything In Starter",
+      "Instagram Set-up",
+      "Premium Restaurant Website",
+      "Google maps intigration",
+      "QR Menu Set-up",
+      "Online Website Menu",
+      "10 Marketing Creative Banners",
       "Local SEO",
-      "Monthly Reports",
-      "Branding",
+      "30 days Support",
+      
     ],
   },
   {
-    title: "Premium",
-    price: "Custom",
+    title: "RestraurantPerformance",
+    price: "4,999",
     features: [
-      "Everything Included",
-      "Paid Ads",
-      "Automation",
-      "WhatsApp Ordering",
+      "Swiggy Setup Management",
+      "Zomato Setup Management",
+      "Menu & Offer Updates",
+      "Google Business Posting",
       "Priority Support",
+      "Monthly Meeting",
+      "Valid For 60days",
+      "Seo Management",
+      "Growth Report"
     ],
   },
 ];
