@@ -17,10 +17,8 @@ export default function Navbar() {
         <div className="max-w-7xl mx-auto px-5 sm:px-6 lg:px-8">
 
           <div className="h-20 lg:h-24 flex items-center justify-between">
-
-            {/* Logo */}
-
-         <Link
+{/* Logo */}
+<Link
   href="/"
   className="
     group
@@ -29,23 +27,28 @@ export default function Navbar() {
     border border-yellow-500/40
     bg-black/50
     backdrop-blur-lg
-    px-5 py-2.5
+    px-3 sm:px-4 md:px-5
+    py-2
     transition-all duration-300
     hover:border-yellow-400
     hover:shadow-[0_0_30px_rgba(250,204,21,0.30)]
-  "
+"
 >
   <Image
     src={logo}
     alt="PrimeTech Logo"
     width={200}
     height={75}
+    priority
     className="
-      w-[200px]
+      w-[120px]
+      sm:w-[150px]
+      md:w-[180px]
+      lg:w-[200px]
       h-auto
       transition-transform
       duration-300
-      group-hover:scale-100
+      group-hover:scale-105
     "
   />
 </Link>
